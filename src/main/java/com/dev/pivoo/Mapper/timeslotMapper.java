@@ -1,8 +1,6 @@
 package com.dev.pivoo.Mapper;
 
-import com.dev.pivoo.DTO.requests.planningfinanceRequest;
 import com.dev.pivoo.DTO.requests.timeslotRequest;
-import com.dev.pivoo.model.planningfinance;
 import com.dev.pivoo.model.timeslot;
 import org.springframework.stereotype.Component;
 
@@ -12,7 +10,7 @@ public class timeslotMapper {
         timeslot timeslot = new timeslot();
 
         timeslot.setTimeslot_day(request.timeslot_day());
-        timeslot.setTimeslot_hour(request.timeslot_hour());
+        timeslot.setTimeslot_date(request.timeslot_date());
         timeslot.setPrice(request.price());
         timeslot.setStatus(request.status());
         timeslot.setPaid(request.paid());

@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 public record timeslotRequest (
     week_days timeslot_day,
 
-    Time timeslot_hour,
+    LocalDateTime timeslot_date,
 
     Long id_client,
 
